@@ -55,9 +55,6 @@ rawdata/
 ├── jeemains/              # JEE Main PDFs categorized by Year and Shift
 │   ├── 2024/
 │   └── ...
-├── download_gate.mjs      # Automated download script for GATE
-├── download_jeeadv.mjs    # Automated download script for JEE Advanced
-├── download_jeemains.mjs  # Automated download script for JEE Main
 ```
 
 ---
