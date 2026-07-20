@@ -25,7 +25,7 @@ This dataset contains raw PDF question papers, official answer keys, and extract
 
 ---
 
-##  Data Sources & Attribution
+## Data Sources & Attribution
 
 The data in this repository was scraped and compiled from official conducting authority portals and public educational archives for research, educational, and benchmarking purposes:
 
@@ -58,12 +58,11 @@ rawdata/
 ├── download_gate.mjs      # Automated download script for GATE
 ├── download_jeeadv.mjs    # Automated download script for JEE Advanced
 ├── download_jeemains.mjs  # Automated download script for JEE Main
-└── parse_questions.cjs    # Extractor script for generating structured JSON dataset
 ```
 
 ---
 
-##  How to Use
+## How to Use
 
 ### 1. Using Hugging Face Datasets (Python)
 
@@ -83,7 +82,7 @@ kaggle datasets download -d abhay557/indian-exams-rawdata
 
 ---
 
-## 🛠 Citation & Contact
+## Citation & Contact
 
 If you use this dataset in your research, benchmark, or application, please cite the original examination authorities:
 
