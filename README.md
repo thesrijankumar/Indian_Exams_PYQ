@@ -13,7 +13,7 @@ tags:
   - jee-advanced
   - gate
   - stem
-  - abhay557
+
 pretty_name: Indian Competitive Exams Raw Dataset (GATE, JEE Main, JEE Advanced)
 size_categories:
   - 1G-to-10G
@@ -58,3 +58,7 @@ rawdata/
 ```
 
 ---
+
+# Credits 
+
+All credits to abhay557 and NTA
